@@ -1,0 +1,2834 @@
+Live match:-
+postman request 'https://cricbuzz-cricket.p.rapidapi.com/matches/v1/live' \
+  --header 'Content-Type: application/json' \
+  --header 'x-rapidapi-host: cricbuzz-cricket.p.rapidapi.com' \
+  --header 'x-rapidapi-key: a13885e6f8mshb6863976f9c74dcp15ff38jsnd774e276b914'
+
+Response:-
+{
+    "typeMatches": [
+        {
+            "matchType": "International",
+            "seriesMatches": [
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 11641,
+                        "seriesName": "Afghanistan tour of India 2026",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 148382,
+                                    "seriesId": 11641,
+                                    "seriesName": "Afghanistan tour of India 2026",
+                                    "matchDesc": "One-off Test",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1780718400000",
+                                    "endDate": "1781089200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps",
+                                    "team1": {
+                                        "teamId": 2,
+                                        "teamName": "India",
+                                        "teamSName": "IND",
+                                        "imageId": 776162
+                                    },
+                                    "team2": {
+                                        "teamId": 96,
+                                        "teamName": "Afghanistan",
+                                        "teamSName": "AFG",
+                                        "imageId": 776177
+                                    },
+                                    "venueInfo": {
+                                        "id": 851,
+                                        "ground": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+                                        "city": "New Chandigarh",
+                                        "timezone": "+05:30",
+                                        "latitude": "30.741797",
+                                        "longitude": "76.774915"
+                                    },
+                                    "currBatTeamId": 2,
+                                    "seriesStartDt": "1780704000000",
+                                    "seriesEndDt": "1782086400000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 368,
+                                            "wickets": 3,
+                                            "overs": 84.6
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 10559,
+                        "seriesName": "New Zealand tour of England, 2026",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 129552,
+                                    "seriesId": 10559,
+                                    "seriesName": "New Zealand tour of England, 2026",
+                                    "matchDesc": "1st Test",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1780567200000",
+                                    "endDate": "1780938000000",
+                                    "state": "Rain",
+                                    "status": "Day 3: Rain stops play - New Zealand need 199 runs",
+                                    "team1": {
+                                        "teamId": 9,
+                                        "teamName": "England",
+                                        "teamSName": "ENG",
+                                        "imageId": 776237
+                                    },
+                                    "team2": {
+                                        "teamId": 13,
+                                        "teamName": "New Zealand",
+                                        "teamSName": "NZ",
+                                        "imageId": 776333
+                                    },
+                                    "venueInfo": {
+                                        "id": 19,
+                                        "ground": "Lord's",
+                                        "city": "London",
+                                        "timezone": "+01:00",
+                                        "latitude": "51.529488",
+                                        "longitude": "-0.172926"
+                                    },
+                                    "currBatTeamId": 13,
+                                    "seriesStartDt": "1780531200000",
+                                    "seriesEndDt": "1782864000000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Break"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 140,
+                                            "wickets": 10,
+                                            "overs": 39.4
+                                        },
+                                        "inngs2": {
+                                            "inningsId": 3,
+                                            "runs": 226,
+                                            "wickets": 10,
+                                            "overs": 55.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 113,
+                                            "wickets": 10,
+                                            "overs": 29.5
+                                        },
+                                        "inngs2": {
+                                            "inningsId": 4,
+                                            "runs": 55,
+                                            "wickets": 5,
+                                            "overs": 21.3
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 7572,
+                        "seriesName": "ICC Cricket World Cup League Two 2023-27",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 159910,
+                                    "seriesId": 7572,
+                                    "seriesName": "ICC Cricket World Cup League Two 2023-27",
+                                    "matchDesc": "110th Match",
+                                    "matchFormat": "ODI",
+                                    "startDate": "1780758000000",
+                                    "endDate": "1780786800000",
+                                    "state": "Delay",
+                                    "status": "Toss delayed due to wet outfield",
+                                    "team1": {
+                                        "teamId": 26,
+                                        "teamName": "Canada",
+                                        "teamSName": "CAN",
+                                        "imageId": 776227
+                                    },
+                                    "team2": {
+                                        "teamId": 15,
+                                        "teamName": "United States of America",
+                                        "teamSName": "USA",
+                                        "imageId": 776186
+                                    },
+                                    "venueInfo": {
+                                        "id": 139,
+                                        "ground": "Maple Leaf North-West Ground",
+                                        "city": "King City",
+                                        "timezone": "-04:00",
+                                        "latitude": "36.210861",
+                                        "longitude": "-121.126602"
+                                    },
+                                    "seriesStartDt": "1707955200000",
+                                    "seriesEndDt": "1830211200000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Delay"
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "ad": {
+                        "name": "native_matches",
+                        "layout": "native_large",
+                        "position": 3
+                    }
+                },
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 12364,
+                        "seriesName": "Eswatini Tri Series, 2026",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 158356,
+                                    "seriesId": 12364,
+                                    "seriesName": "Eswatini Tri Series, 2026",
+                                    "matchDesc": "8th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780747200000",
+                                    "endDate": "1780759800000",
+                                    "state": "Toss",
+                                    "status": "Mozambique opt to bat",
+                                    "team1": {
+                                        "teamId": 551,
+                                        "teamName": "Mozambique",
+                                        "teamSName": "MOZ",
+                                        "imageId": 172603
+                                    },
+                                    "team2": {
+                                        "teamId": 570,
+                                        "teamName": "Lesotho",
+                                        "teamSName": "LSO",
+                                        "imageId": 172622
+                                    },
+                                    "venueInfo": {
+                                        "id": 1877,
+                                        "ground": "Malkerns Country Club oval",
+                                        "city": "Malkerns",
+                                        "timezone": "+02:00",
+                                        "latitude": "-26.52192",
+                                        "longitude": "31.19320"
+                                    },
+                                    "seriesStartDt": "1780358400000",
+                                    "seriesEndDt": "1780963200000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Toss"
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 158345,
+                                    "seriesId": 12364,
+                                    "seriesName": "Eswatini Tri Series, 2026",
+                                    "matchDesc": "7th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780731000000",
+                                    "endDate": "1780743600000",
+                                    "state": "Complete",
+                                    "status": "Eswatini won by 3 wkts",
+                                    "team1": {
+                                        "teamId": 551,
+                                        "teamName": "Mozambique",
+                                        "teamSName": "MOZ",
+                                        "imageId": 172603
+                                    },
+                                    "team2": {
+                                        "teamId": 1284,
+                                        "teamName": "Eswatini",
+                                        "teamSName": "SWT",
+                                        "imageId": 248525
+                                    },
+                                    "venueInfo": {
+                                        "id": 1877,
+                                        "ground": "Malkerns Country Club oval",
+                                        "city": "Malkerns",
+                                        "timezone": "+02:00",
+                                        "latitude": "-26.52192",
+                                        "longitude": "31.19320"
+                                    },
+                                    "currBatTeamId": 1284,
+                                    "seriesStartDt": "1780358400000",
+                                    "seriesEndDt": "1780963200000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Complete"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 190,
+                                            "wickets": 7,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 191,
+                                            "wickets": 7,
+                                            "overs": 19.3
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "matchType": "League",
+            "seriesMatches": [
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 12530,
+                        "seriesName": "Madhya Pradesh Premier League 2026",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 160394,
+                                    "seriesId": 12530,
+                                    "seriesName": "Madhya Pradesh Premier League 2026",
+                                    "matchDesc": "7th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780754400000",
+                                    "endDate": "1780767000000",
+                                    "state": "Innings Break",
+                                    "status": "Innings Break",
+                                    "team1": {
+                                        "teamId": 2490,
+                                        "teamName": "Indore Pink Panthers",
+                                        "teamSName": "IPP",
+                                        "imageId": 715355
+                                    },
+                                    "team2": {
+                                        "teamId": 2457,
+                                        "teamName": "Jabalpur Royal Lions",
+                                        "teamSName": "JRL",
+                                        "imageId": 715351
+                                    },
+                                    "venueInfo": {
+                                        "id": 152,
+                                        "ground": "Holkar Stadium",
+                                        "city": "Indore",
+                                        "timezone": "+05:30",
+                                        "latitude": "22.724371",
+                                        "longitude": "75.879701"
+                                    },
+                                    "currBatTeamId": 2490,
+                                    "seriesStartDt": "1780444800000",
+                                    "seriesEndDt": "1782604800000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Ings Break"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 148,
+                                            "wickets": 8,
+                                            "overs": 19.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 160383,
+                                    "seriesId": 12530,
+                                    "seriesName": "Madhya Pradesh Premier League 2026",
+                                    "matchDesc": "6th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780738200000",
+                                    "endDate": "1780750800000",
+                                    "state": "Complete",
+                                    "status": "Rewa Jaguars won by 9 wkts",
+                                    "team1": {
+                                        "teamId": 2470,
+                                        "teamName": "Bundelkhand Bulls",
+                                        "teamSName": "BKB",
+                                        "imageId": 715359
+                                    },
+                                    "team2": {
+                                        "teamId": 2479,
+                                        "teamName": "Rewa Jaguars",
+                                        "teamSName": "RJ",
+                                        "imageId": 715358
+                                    },
+                                    "venueInfo": {
+                                        "id": 152,
+                                        "ground": "Holkar Stadium",
+                                        "city": "Indore",
+                                        "timezone": "+05:30",
+                                        "latitude": "22.724371",
+                                        "longitude": "75.879701"
+                                    },
+                                    "currBatTeamId": 2479,
+                                    "seriesStartDt": "1780444800000",
+                                    "seriesEndDt": "1782604800000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "RJ Won"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 74,
+                                            "wickets": 10,
+                                            "overs": 15.3
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 76,
+                                            "wickets": 1,
+                                            "overs": 5.1
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 12299,
+                        "seriesName": "T20 Mumbai 2026",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 156806,
+                                    "seriesId": 12299,
+                                    "seriesName": "T20 Mumbai 2026",
+                                    "matchDesc": "12th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780752600000",
+                                    "endDate": "1780765200000",
+                                    "state": "In Progress",
+                                    "status": "SoBo Mumbai Falcons need 90 runs in 78 balls",
+                                    "team1": {
+                                        "teamId": 579,
+                                        "teamName": "Triumphs Knights MNE",
+                                        "teamSName": "TKMNE",
+                                        "imageId": 172625
+                                    },
+                                    "team2": {
+                                        "teamId": 2399,
+                                        "teamName": "SoBo Mumbai Falcons",
+                                        "teamSName": "SMF",
+                                        "imageId": 713541
+                                    },
+                                    "venueInfo": {
+                                        "id": 81,
+                                        "ground": "Wankhede Stadium",
+                                        "city": "Mumbai",
+                                        "timezone": "+05:30",
+                                        "latitude": "18.938956",
+                                        "longitude": "72.825719"
+                                    },
+                                    "currBatTeamId": 2399,
+                                    "seriesStartDt": "1780272000000",
+                                    "seriesEndDt": "1781481600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "In Progress"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 147,
+                                            "wickets": 8,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 58,
+                                            "wickets": 2,
+                                            "overs": 6.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 156795,
+                                    "seriesId": 12299,
+                                    "seriesName": "T20 Mumbai 2026",
+                                    "matchDesc": "11th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780734600000",
+                                    "endDate": "1780747200000",
+                                    "state": "Complete",
+                                    "status": "MSC Maratha Royals won by 25 runs",
+                                    "team1": {
+                                        "teamId": 2396,
+                                        "teamName": "MSC Maratha Royals",
+                                        "teamSName": "MSCMR",
+                                        "imageId": 713540
+                                    },
+                                    "team2": {
+                                        "teamId": 584,
+                                        "teamName": "Bandra Blasters",
+                                        "teamSName": "BB",
+                                        "imageId": 172630
+                                    },
+                                    "venueInfo": {
+                                        "id": 81,
+                                        "ground": "Wankhede Stadium",
+                                        "city": "Mumbai",
+                                        "timezone": "+05:30",
+                                        "latitude": "18.938956",
+                                        "longitude": "72.825719"
+                                    },
+                                    "currBatTeamId": 2396,
+                                    "seriesStartDt": "1780272000000",
+                                    "seriesEndDt": "1781481600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Complete"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 203,
+                                            "wickets": 8,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 178,
+                                            "wickets": 10,
+                                            "overs": 17.5
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "matchType": "Women",
+            "seriesMatches": [
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 12254,
+                        "seriesName": "ICC Womens T20 World Cup Warm-up Matches 2026",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 156014,
+                                    "seriesId": 12254,
+                                    "seriesName": "ICC Womens T20 World Cup Warm-up Matches 2026",
+                                    "matchDesc": "4th Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780754400000",
+                                    "endDate": "1780767000000",
+                                    "state": "In Progress",
+                                    "status": "Bangladesh Women need 168 runs",
+                                    "team1": {
+                                        "teamId": 98,
+                                        "teamName": "New Zealand Women",
+                                        "teamSName": "NZW",
+                                        "imageId": 776338
+                                    },
+                                    "team2": {
+                                        "teamId": 329,
+                                        "teamName": "Bangladesh Women",
+                                        "teamSName": "BANW",
+                                        "imageId": 776213
+                                    },
+                                    "venueInfo": {
+                                        "id": 366,
+                                        "ground": "Haslegrave Ground",
+                                        "city": "Loughborough",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.766637",
+                                        "longitude": "-1.22671"
+                                    },
+                                    "currBatTeamId": 329,
+                                    "seriesStartDt": "1780704000000",
+                                    "seriesEndDt": "1781222400000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "In Progress"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 193,
+                                            "wickets": 3,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 26,
+                                            "wickets": 2,
+                                            "overs": 3.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 156003,
+                                    "seriesId": 12254,
+                                    "seriesName": "ICC Womens T20 World Cup Warm-up Matches 2026",
+                                    "matchDesc": "3rd Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780754400000",
+                                    "endDate": "1780767000000",
+                                    "state": "In Progress",
+                                    "status": "Pakistan Women opt to bat",
+                                    "team1": {
+                                        "teamId": 259,
+                                        "teamName": "Pakistan Women",
+                                        "teamSName": "PAKW",
+                                        "imageId": 776311
+                                    },
+                                    "team2": {
+                                        "teamId": 258,
+                                        "teamName": "Sri Lanka Women",
+                                        "teamSName": "SLW",
+                                        "imageId": 776267
+                                    },
+                                    "venueInfo": {
+                                        "id": 226,
+                                        "ground": "County Ground",
+                                        "city": "Derby",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.927517",
+                                        "longitude": "-1.461188"
+                                    },
+                                    "currBatTeamId": 259,
+                                    "seriesStartDt": "1780704000000",
+                                    "seriesEndDt": "1781222400000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "In Progress"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 162,
+                                            "wickets": 7,
+                                            "overs": 19.4
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 155983,
+                                    "seriesId": 12254,
+                                    "seriesName": "ICC Womens T20 World Cup Warm-up Matches 2026",
+                                    "matchDesc": "1st Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780736400000",
+                                    "endDate": "1780749000000",
+                                    "state": "Complete",
+                                    "status": "Scotland Women won by 58 runs",
+                                    "team1": {
+                                        "teamId": 389,
+                                        "teamName": "Scotland Women",
+                                        "teamSName": "SCOW",
+                                        "imageId": 776283
+                                    },
+                                    "team2": {
+                                        "teamId": 188,
+                                        "teamName": "Netherlands Women",
+                                        "teamSName": "NEDW",
+                                        "imageId": 776337
+                                    },
+                                    "venueInfo": {
+                                        "id": 226,
+                                        "ground": "County Ground",
+                                        "city": "Derby",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.927517",
+                                        "longitude": "-1.461188"
+                                    },
+                                    "currBatTeamId": 389,
+                                    "seriesStartDt": "1780704000000",
+                                    "seriesEndDt": "1781222400000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Complete"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 163,
+                                            "wickets": 5,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 105,
+                                            "wickets": 10,
+                                            "overs": 19.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 155992,
+                                    "seriesId": 12254,
+                                    "seriesName": "ICC Womens T20 World Cup Warm-up Matches 2026",
+                                    "matchDesc": "2nd Match",
+                                    "matchFormat": "T20",
+                                    "startDate": "1780736400000",
+                                    "endDate": "1780749000000",
+                                    "state": "Complete",
+                                    "status": "South Africa Women won by 15 runs - 18 Overs game due to rain",
+                                    "team1": {
+                                        "teamId": 260,
+                                        "teamName": "South Africa Women",
+                                        "teamSName": "RSAW",
+                                        "imageId": 776293
+                                    },
+                                    "team2": {
+                                        "teamId": 189,
+                                        "teamName": "Ireland Women",
+                                        "teamSName": "IREW",
+                                        "imageId": 839468
+                                    },
+                                    "venueInfo": {
+                                        "id": 366,
+                                        "ground": "Haslegrave Ground",
+                                        "city": "Loughborough",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.766637",
+                                        "longitude": "-1.22671"
+                                    },
+                                    "currBatTeamId": 260,
+                                    "seriesStartDt": "1780704000000",
+                                    "seriesEndDt": "1781222400000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Complete"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 135,
+                                            "wickets": 8,
+                                            "overs": 17.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 120,
+                                            "wickets": 10,
+                                            "overs": 17.4
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "filters": {
+        "matchType": [
+            "International",
+            "League",
+            "Domestic",
+            "Women"
+        ]
+    },
+    "appIndex": {
+        "seoTitle": "Live Cricket Score - Scorecard and Match Results",
+        "webURL": "www.cricbuzz.com/live-cricket-scores/"
+    },
+    "responseLastUpdated": "1780762383"
+}
+
+
+Recent Match:-
+curl --request GET \
+	--url https://cricbuzz-cricket.p.rapidapi.com/matches/v1/recent \
+	--header 'Content-Type: application/json' \
+	--header 'x-rapidapi-host: cricbuzz-cricket.p.rapidapi.com' \
+	--header 'x-rapidapi-key: a13885e6f8mshb6863976f9c74dcp15ff38jsnd774e276b914'
+
+Response:-
+{
+  "typeMatches": [
+    {
+      "matchType": "International",
+      "seriesMatches": [
+        {
+          "seriesAdWrapper": {
+            "seriesId": 8796,
+            "seriesName": "West Indies tour of England, 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 105820,
+                  "seriesId": 8796,
+                  "seriesName": "West Indies tour of England, 2025",
+                  "matchDesc": "2nd ODI",
+                  "matchFormat": "ODI",
+                  "startDate": "1748772000000",
+                  "endDate": "1748800800000",
+                  "state": "In Progress",
+                  "status": "England opt to bowl",
+                  "team1": {
+                    "teamId": 10,
+                    "teamName": "West Indies",
+                    "teamSName": "WI",
+                    "imageId": 172124
+                  },
+                  "team2": {
+                    "teamId": 9,
+                    "teamName": "England",
+                    "teamSName": "ENG",
+                    "imageId": 172123
+                  },
+                  "venueInfo": {
+                    "id": 62,
+                    "ground": "Sophia Gardens",
+                    "city": "Cardiff",
+                    "timezone": "+01:00",
+                    "latitude": "51.484257",
+                    "longitude": "-3.189187"
+                  },
+                  "currBatTeamId": 10,
+                  "seriesStartDt": "1748476800000",
+                  "seriesEndDt": "1749686400000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "In Progress",
+                  "isFantasyEnabled": true
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 94,
+                      "wickets": 1,
+                      "overs": 16.6
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "adDetail": {
+            "name": "native_matches",
+            "layout": "native_large",
+            "position": 1
+          }
+        },
+        {
+          "seriesAdWrapper": {
+            "seriesId": 9920,
+            "seriesName": "Switzerland tour of Austria, 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 119765,
+                  "seriesId": 9920,
+                  "seriesName": "Switzerland tour of Austria, 2025",
+                  "matchDesc": "3rd Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748696400000",
+                  "endDate": "1748709000000",
+                  "state": "Complete",
+                  "status": "Switzerland won by 3 wkts",
+                  "team1": {
+                    "teamId": 532,
+                    "teamName": "Austria",
+                    "teamSName": "AUT",
+                    "imageId": 172583
+                  },
+                  "team2": {
+                    "teamId": 1062,
+                    "teamName": "Switzerland",
+                    "teamSName": "SUI",
+                    "imageId": 247207
+                  },
+                  "venueInfo": {
+                    "id": 1438076,
+                    "ground": "Velden Cricket Ground",
+                    "city": "Latschach",
+                    "timezone": "+02:00",
+                    "latitude": "46.5821089",
+                    "longitude": "14.0332147"
+                  },
+                  "currBatTeamId": 1062,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "SUI Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 148,
+                      "wickets": 8,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 154,
+                      "wickets": 7,
+                      "overs": 18.2
+                    }
+                  }
+                }
+              },
+              {
+                "matchInfo": {
+                  "matchId": 119762,
+                  "seriesId": 9920,
+                  "seriesName": "Switzerland tour of Austria, 2025",
+                  "matchDesc": "2nd Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748678400000",
+                  "endDate": "1748691000000",
+                  "state": "Complete",
+                  "status": "Austria won by 17 runs",
+                  "team1": {
+                    "teamId": 532,
+                    "teamName": "Austria",
+                    "teamSName": "AUT",
+                    "imageId": 172583
+                  },
+                  "team2": {
+                    "teamId": 1062,
+                    "teamName": "Switzerland",
+                    "teamSName": "SUI",
+                    "imageId": 247207
+                  },
+                  "venueInfo": {
+                    "id": 1438076,
+                    "ground": "Velden Cricket Ground",
+                    "city": "Latschach",
+                    "timezone": "+02:00",
+                    "latitude": "46.5821089",
+                    "longitude": "14.0332147"
+                  },
+                  "currBatTeamId": 532,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "AUT Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 161,
+                      "wickets": 8,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 144,
+                      "wickets": 7,
+                      "overs": 19.6
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "seriesAdWrapper": {
+            "seriesId": 9818,
+            "seriesName": "Mdina Cup 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 118676,
+                  "seriesId": 9818,
+                  "seriesName": "Mdina Cup 2025",
+                  "matchDesc": "6th Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748706300000",
+                  "endDate": "1748718900000",
+                  "state": "Complete",
+                  "status": "Portugal won by 5 wkts",
+                  "team1": {
+                    "teamId": 541,
+                    "teamName": "Belgium",
+                    "teamSName": "BEL",
+                    "imageId": 172592
+                  },
+                  "team2": {
+                    "teamId": 596,
+                    "teamName": "Portugal",
+                    "teamSName": "PORT",
+                    "imageId": 248442
+                  },
+                  "venueInfo": {
+                    "id": 1438067,
+                    "ground": "Stars Arena Hofstade",
+                    "city": "Zemst",
+                    "timezone": "+02:00",
+                    "latitude": "50.9856788",
+                    "longitude": "4.4800377"
+                  },
+                  "currBatTeamId": 596,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "PORT Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 102,
+                      "wickets": 10,
+                      "overs": 18.4
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 105,
+                      "wickets": 5,
+                      "overs": 11.2
+                    }
+                  }
+                }
+              },
+              {
+                "matchInfo": {
+                  "matchId": 118667,
+                  "seriesId": 9818,
+                  "seriesName": "Mdina Cup 2025",
+                  "matchDesc": "5th Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748691900000",
+                  "endDate": "1748704500000",
+                  "state": "Complete",
+                  "status": "Portugal won by 8 wkts",
+                  "team1": {
+                    "teamId": 522,
+                    "teamName": "Malta",
+                    "teamSName": "MALTA",
+                    "imageId": 172572
+                  },
+                  "team2": {
+                    "teamId": 596,
+                    "teamName": "Portugal",
+                    "teamSName": "PORT",
+                    "imageId": 248442
+                  },
+                  "venueInfo": {
+                    "id": 1438067,
+                    "ground": "Stars Arena Hofstade",
+                    "city": "Zemst",
+                    "timezone": "+02:00",
+                    "latitude": "50.9856788",
+                    "longitude": "4.4800377"
+                  },
+                  "currBatTeamId": 596,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "PORT Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 133,
+                      "wickets": 7,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 136,
+                      "wickets": 2,
+                      "overs": 14.6
+                    }
+                  }
+                }
+              },
+              {
+                "matchInfo": {
+                  "matchId": 118664,
+                  "seriesId": 9818,
+                  "seriesName": "Mdina Cup 2025",
+                  "matchDesc": "4th Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748677500000",
+                  "endDate": "1748690100000",
+                  "state": "Complete",
+                  "status": "Belgium won by 103 runs",
+                  "team1": {
+                    "teamId": 541,
+                    "teamName": "Belgium",
+                    "teamSName": "BEL",
+                    "imageId": 172592
+                  },
+                  "team2": {
+                    "teamId": 522,
+                    "teamName": "Malta",
+                    "teamSName": "MALTA",
+                    "imageId": 172572
+                  },
+                  "venueInfo": {
+                    "id": 1438067,
+                    "ground": "Stars Arena Hofstade",
+                    "city": "Zemst",
+                    "timezone": "+02:00",
+                    "latitude": "50.9856788",
+                    "longitude": "4.4800377"
+                  },
+                  "currBatTeamId": 541,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "BEL Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 177,
+                      "wickets": 5,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 74,
+                      "wickets": 10,
+                      "overs": 15.2
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchType": "Domestic",
+      "seriesMatches": [
+        {
+          "seriesAdWrapper": {
+            "seriesId": 9854,
+            "seriesName": "India A tour of England, 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 119009,
+                  "seriesId": 9854,
+                  "seriesName": "India A tour of England, 2025",
+                  "matchDesc": "1st Unofficial Test",
+                  "matchFormat": "TEST",
+                  "startDate": "1748599200000",
+                  "endDate": "1748883600000",
+                  "state": "In Progress",
+                  "status": "Day 3: 1st Session - England Lions trail by 245 runs",
+                  "team1": {
+                    "teamId": 78,
+                    "teamName": "India A",
+                    "teamSName": "INDA",
+                    "imageId": 693099
+                  },
+                  "team2": {
+                    "teamId": 42,
+                    "teamName": "England Lions",
+                    "teamSName": "ENGA",
+                    "imageId": 172149
+                  },
+                  "venueInfo": {
+                    "id": 67,
+                    "ground": "St Lawrence Ground",
+                    "city": "Canterbury",
+                    "timezone": "+01:00",
+                    "latitude": "51.267447",
+                    "longitude": "1.091621"
+                  },
+                  "currBatTeamId": 42,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1749600000000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "In Progress"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 557,
+                      "wickets": 10,
+                      "overs": 125.1
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 312,
+                      "wickets": 2,
+                      "overs": 66.6
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "filters": {
+    "matchType": [
+      "International",
+      "League",
+      "Domestic",
+      "Women"
+    ]
+  },
+  "appIndex": {
+    "seoTitle": "Live Cricket Score - Scorecard and Match Results",
+    "webURL": "www.cricbuzz.com/live-cricket-scores/"
+  },
+  "responseLastUpdated": "1748776946"
+}
+
+Upcoming Match :-
+curl --request GET \
+	--url https://cricbuzz-cricket.p.rapidapi.com/matches/v1/upcoming \
+	--header 'Content-Type: application/json' \
+	--header 'x-rapidapi-host: cricbuzz-cricket.p.rapidapi.com' \
+	--header 'x-rapidapi-key: a13885e6f8mshb6863976f9c74dcp15ff38jsnd774e276b914'
+
+Response:-
+{
+  "typeMatches": [
+    {
+      "matchType": "International",
+      "seriesMatches": [
+        {
+          "seriesAdWrapper": {
+            "seriesId": 8796,
+            "seriesName": "West Indies tour of England, 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 105820,
+                  "seriesId": 8796,
+                  "seriesName": "West Indies tour of England, 2025",
+                  "matchDesc": "2nd ODI",
+                  "matchFormat": "ODI",
+                  "startDate": "1748772000000",
+                  "endDate": "1748800800000",
+                  "state": "In Progress",
+                  "status": "England opt to bowl",
+                  "team1": {
+                    "teamId": 10,
+                    "teamName": "West Indies",
+                    "teamSName": "WI",
+                    "imageId": 172124
+                  },
+                  "team2": {
+                    "teamId": 9,
+                    "teamName": "England",
+                    "teamSName": "ENG",
+                    "imageId": 172123
+                  },
+                  "venueInfo": {
+                    "id": 62,
+                    "ground": "Sophia Gardens",
+                    "city": "Cardiff",
+                    "timezone": "+01:00",
+                    "latitude": "51.484257",
+                    "longitude": "-3.189187"
+                  },
+                  "currBatTeamId": 10,
+                  "seriesStartDt": "1748476800000",
+                  "seriesEndDt": "1749686400000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "In Progress",
+                  "isFantasyEnabled": true
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 94,
+                      "wickets": 1,
+                      "overs": 16.6
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "adDetail": {
+            "name": "native_matches",
+            "layout": "native_large",
+            "position": 1
+          }
+        },
+        {
+          "seriesAdWrapper": {
+            "seriesId": 9920,
+            "seriesName": "Switzerland tour of Austria, 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 119765,
+                  "seriesId": 9920,
+                  "seriesName": "Switzerland tour of Austria, 2025",
+                  "matchDesc": "3rd Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748696400000",
+                  "endDate": "1748709000000",
+                  "state": "Complete",
+                  "status": "Switzerland won by 3 wkts",
+                  "team1": {
+                    "teamId": 532,
+                    "teamName": "Austria",
+                    "teamSName": "AUT",
+                    "imageId": 172583
+                  },
+                  "team2": {
+                    "teamId": 1062,
+                    "teamName": "Switzerland",
+                    "teamSName": "SUI",
+                    "imageId": 247207
+                  },
+                  "venueInfo": {
+                    "id": 1438076,
+                    "ground": "Velden Cricket Ground",
+                    "city": "Latschach",
+                    "timezone": "+02:00",
+                    "latitude": "46.5821089",
+                    "longitude": "14.0332147"
+                  },
+                  "currBatTeamId": 1062,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "SUI Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 148,
+                      "wickets": 8,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 154,
+                      "wickets": 7,
+                      "overs": 18.2
+                    }
+                  }
+                }
+              },
+              {
+                "matchInfo": {
+                  "matchId": 119762,
+                  "seriesId": 9920,
+                  "seriesName": "Switzerland tour of Austria, 2025",
+                  "matchDesc": "2nd Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748678400000",
+                  "endDate": "1748691000000",
+                  "state": "Complete",
+                  "status": "Austria won by 17 runs",
+                  "team1": {
+                    "teamId": 532,
+                    "teamName": "Austria",
+                    "teamSName": "AUT",
+                    "imageId": 172583
+                  },
+                  "team2": {
+                    "teamId": 1062,
+                    "teamName": "Switzerland",
+                    "teamSName": "SUI",
+                    "imageId": 247207
+                  },
+                  "venueInfo": {
+                    "id": 1438076,
+                    "ground": "Velden Cricket Ground",
+                    "city": "Latschach",
+                    "timezone": "+02:00",
+                    "latitude": "46.5821089",
+                    "longitude": "14.0332147"
+                  },
+                  "currBatTeamId": 532,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "AUT Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 161,
+                      "wickets": 8,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 144,
+                      "wickets": 7,
+                      "overs": 19.6
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "seriesAdWrapper": {
+            "seriesId": 9818,
+            "seriesName": "Mdina Cup 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 118676,
+                  "seriesId": 9818,
+                  "seriesName": "Mdina Cup 2025",
+                  "matchDesc": "6th Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748706300000",
+                  "endDate": "1748718900000",
+                  "state": "Complete",
+                  "status": "Portugal won by 5 wkts",
+                  "team1": {
+                    "teamId": 541,
+                    "teamName": "Belgium",
+                    "teamSName": "BEL",
+                    "imageId": 172592
+                  },
+                  "team2": {
+                    "teamId": 596,
+                    "teamName": "Portugal",
+                    "teamSName": "PORT",
+                    "imageId": 248442
+                  },
+                  "venueInfo": {
+                    "id": 1438067,
+                    "ground": "Stars Arena Hofstade",
+                    "city": "Zemst",
+                    "timezone": "+02:00",
+                    "latitude": "50.9856788",
+                    "longitude": "4.4800377"
+                  },
+                  "currBatTeamId": 596,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "PORT Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 102,
+                      "wickets": 10,
+                      "overs": 18.4
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 105,
+                      "wickets": 5,
+                      "overs": 11.2
+                    }
+                  }
+                }
+              },
+              {
+                "matchInfo": {
+                  "matchId": 118667,
+                  "seriesId": 9818,
+                  "seriesName": "Mdina Cup 2025",
+                  "matchDesc": "5th Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748691900000",
+                  "endDate": "1748704500000",
+                  "state": "Complete",
+                  "status": "Portugal won by 8 wkts",
+                  "team1": {
+                    "teamId": 522,
+                    "teamName": "Malta",
+                    "teamSName": "MALTA",
+                    "imageId": 172572
+                  },
+                  "team2": {
+                    "teamId": 596,
+                    "teamName": "Portugal",
+                    "teamSName": "PORT",
+                    "imageId": 248442
+                  },
+                  "venueInfo": {
+                    "id": 1438067,
+                    "ground": "Stars Arena Hofstade",
+                    "city": "Zemst",
+                    "timezone": "+02:00",
+                    "latitude": "50.9856788",
+                    "longitude": "4.4800377"
+                  },
+                  "currBatTeamId": 596,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "PORT Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 133,
+                      "wickets": 7,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 136,
+                      "wickets": 2,
+                      "overs": 14.6
+                    }
+                  }
+                }
+              },
+              {
+                "matchInfo": {
+                  "matchId": 118664,
+                  "seriesId": 9818,
+                  "seriesName": "Mdina Cup 2025",
+                  "matchDesc": "4th Match",
+                  "matchFormat": "T20",
+                  "startDate": "1748677500000",
+                  "endDate": "1748690100000",
+                  "state": "Complete",
+                  "status": "Belgium won by 103 runs",
+                  "team1": {
+                    "teamId": 541,
+                    "teamName": "Belgium",
+                    "teamSName": "BEL",
+                    "imageId": 172592
+                  },
+                  "team2": {
+                    "teamId": 522,
+                    "teamName": "Malta",
+                    "teamSName": "MALTA",
+                    "imageId": 172572
+                  },
+                  "venueInfo": {
+                    "id": 1438067,
+                    "ground": "Stars Arena Hofstade",
+                    "city": "Zemst",
+                    "timezone": "+02:00",
+                    "latitude": "50.9856788",
+                    "longitude": "4.4800377"
+                  },
+                  "currBatTeamId": 541,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1748908800000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "BEL Won"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 177,
+                      "wickets": 5,
+                      "overs": 19.6
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 74,
+                      "wickets": 10,
+                      "overs": 15.2
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchType": "Domestic",
+      "seriesMatches": [
+        {
+          "seriesAdWrapper": {
+            "seriesId": 9854,
+            "seriesName": "India A tour of England, 2025",
+            "matches": [
+              {
+                "matchInfo": {
+                  "matchId": 119009,
+                  "seriesId": 9854,
+                  "seriesName": "India A tour of England, 2025",
+                  "matchDesc": "1st Unofficial Test",
+                  "matchFormat": "TEST",
+                  "startDate": "1748599200000",
+                  "endDate": "1748883600000",
+                  "state": "In Progress",
+                  "status": "Day 3: 1st Session - England Lions trail by 245 runs",
+                  "team1": {
+                    "teamId": 78,
+                    "teamName": "India A",
+                    "teamSName": "INDA",
+                    "imageId": 693099
+                  },
+                  "team2": {
+                    "teamId": 42,
+                    "teamName": "England Lions",
+                    "teamSName": "ENGA",
+                    "imageId": 172149
+                  },
+                  "venueInfo": {
+                    "id": 67,
+                    "ground": "St Lawrence Ground",
+                    "city": "Canterbury",
+                    "timezone": "+01:00",
+                    "latitude": "51.267447",
+                    "longitude": "1.091621"
+                  },
+                  "currBatTeamId": 42,
+                  "seriesStartDt": "1748563200000",
+                  "seriesEndDt": "1749600000000",
+                  "isTimeAnnounced": true,
+                  "stateTitle": "In Progress"
+                },
+                "matchScore": {
+                  "team1Score": {
+                    "inngs1": {
+                      "inningsId": 1,
+                      "runs": 557,
+                      "wickets": 10,
+                      "overs": 125.1
+                    }
+                  },
+                  "team2Score": {
+                    "inngs1": {
+                      "inningsId": 2,
+                      "runs": 312,
+                      "wickets": 2,
+                      "overs": 66.6
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "filters": {
+    "matchType": [
+      "International",
+      "League",
+      "Domestic",
+      "Women"
+    ]
+  },
+  "appIndex": {
+    "seoTitle": "Live Cricket Score - Scorecard and Match Results",
+    "webURL": "www.cricbuzz.com/live-cricket-scores/"
+  },
+  "responseLastUpdated": "1748776946"
+}
+
+
+Match details Based on Match Id:-
+postman request 'https://cricbuzz-cricket.p.rapidapi.com/mcenter/v1/148382' \
+  --header 'Content-Type: application/json' \
+  --header 'x-rapidapi-host: cricbuzz-cricket.p.rapidapi.com' \
+  --header 'x-rapidapi-key: a13885e6f8mshb6863976f9c74dcp15ff38jsnd774e276b914'
+
+Response:-
+{
+    "matchid": 148382,
+    "seriesid": 11641,
+    "seriesname": "Afghanistan tour of India 2026",
+    "matchdesc": "One-off Test",
+    "matchformat": "TEST",
+    "startdate": 1780718400000,
+    "enddate": 1781089200000,
+    "state": "Stumps",
+    "status": "Day 1: Stumps-India opt to bat",
+    "team1": {
+        "teamid": 2,
+        "teamname": "India",
+        "teamsname": "IND",
+        "isfullmember": false,
+        "isassociated": false,
+        "isleagueteam": false,
+        "iswomenteam": false,
+        "isheader": false,
+        "isactive": false,
+        "teampriority": "",
+        "isvideopresent": false,
+        "imageid": 0,
+        "countryname": "",
+        "belongsto": "",
+        "teamcolor": ""
+    },
+    "team2": {
+        "teamid": 96,
+        "teamname": "Afghanistan",
+        "teamsname": "AFG",
+        "isfullmember": false,
+        "isassociated": false,
+        "isleagueteam": false,
+        "iswomenteam": false,
+        "isheader": false,
+        "isactive": false,
+        "teampriority": "",
+        "isvideopresent": false,
+        "imageid": 0,
+        "countryname": "",
+        "belongsto": "",
+        "teamcolor": ""
+    },
+    "umpire1": {
+        "id": 5398,
+        "name": "Richard Illingworth",
+        "country": "ENG"
+    },
+    "umpire2": {
+        "id": 6865,
+        "name": "Sharfuddoula",
+        "country": "BAN"
+    },
+    "umpire3": {
+        "id": 6864,
+        "name": "Chris Gaffaney",
+        "country": "NZ"
+    },
+    "referee": {
+        "id": 3513,
+        "name": "Ranjan Madugalle",
+        "country": "SL"
+    },
+    "venueinfo": {
+        "id": 851,
+        "ground": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+        "city": "New Chandigarh",
+        "country": "India",
+        "timezone": "+05:30",
+        "established": 2021,
+        "capacity": "38000",
+        "knownas": "",
+        "ends": "",
+        "hometeam": "Punjab, Punjab Kings",
+        "floodlights": false,
+        "curator": "",
+        "profile": "",
+        "imageurl": "",
+        "groundlength": 0.0,
+        "groundwidth": 0.0,
+        "othersports": "",
+        "imageid": 0,
+        "latitude": "",
+        "longitude": ""
+    },
+    "currbatteamid": 0,
+    "ismatchnotcovered": false,
+    "appindex": {
+        "seotitle": "Cricket match facts IND vs AFG One-off Test,Afghanistan tour of India 2026 | Cricbuzz.com",
+        "weburl": "http://www.cricbuzz.com/cricket-match-facts/148382/ind-vs-afg-one-off-test-afghanistan-tour-of-india-2026"
+    },
+    "istournament": false,
+    "tossstatus": "India opt to bat",
+    "seriesstartdt": 1780617600000,
+    "seriesenddt": 1782000000000,
+    "istimeannounced": false,
+    "statetitle": "",
+    "replacematchid": 0,
+    "livestreamenabled": false,
+    "isfantasyenabled": false,
+    "broadcastinfo": [
+        {
+            "country": "IN",
+            "broadcaster": [
+                {
+                    "broadcasttype": "Streaming",
+                    "value": "JioHotstar"
+                },
+                {
+                    "broadcasttype": "TV",
+                    "value": "Star Sports Network"
+                }
+            ]
+        }
+    ],
+    "daynight": false,
+    "matchtype": "International",
+    "seriestype": "",
+    "shortstatus": "IND opt to bat",
+    "boundarytrackervalues": {
+        "boundarytrackervalue": []
+    },
+    "matchimageid": 1003844,
+    "islivestreamenabled": false,
+    "isfantasyhandbookenabled": false,
+    "isforecastenabled": false,
+    "ispollenabled": true
+}
+
+Match scoreCard based on maatch id:-
+postman request 'https://cricbuzz-cricket.p.rapidapi.com/mcenter/v1/148382/hscard' \
+  --header 'Content-Type: application/json' \
+  --header 'x-rapidapi-host: cricbuzz-cricket.p.rapidapi.com' \
+  --header 'x-rapidapi-key: a13885e6f8mshb6863976f9c74dcp15ff38jsnd774e276b914'
+
+Response:-
+{
+    "scorecard": [
+        {
+            "inningsid": 1,
+            "batsman": [
+                {
+                    "id": 13940,
+                    "balls": 32,
+                    "runs": 24,
+                    "fours": 5,
+                    "sixes": 0,
+                    "strkrate": "75",
+                    "name": "Yashasvi Jaiswal",
+                    "nickname": "Yashasvi Jaiswal",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "c Afsar Zazai b Saleem Safi",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 8733,
+                    "balls": 165,
+                    "runs": 100,
+                    "fours": 11,
+                    "sixes": 0,
+                    "strkrate": "60.61",
+                    "name": "KL Rahul",
+                    "nickname": "KL Rahul",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "c Rahmanullah Gurbaz b Ziaur Rahman Sharifi",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 13866,
+                    "balls": 104,
+                    "runs": 81,
+                    "fours": 13,
+                    "sixes": 0,
+                    "strkrate": "77.88",
+                    "name": "Sai Sudharsan",
+                    "nickname": "Sai Sudharsan",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "c Afsar Zazai b Saleem Safi",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 11808,
+                    "balls": 143,
+                    "runs": 103,
+                    "fours": 11,
+                    "sixes": 1,
+                    "strkrate": "72.03",
+                    "name": "Shubman Gill",
+                    "nickname": "Shubman Gill",
+                    "iscaptain": true,
+                    "iskeeper": false,
+                    "outdec": "batting",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 10744,
+                    "balls": 70,
+                    "runs": 50,
+                    "fours": 2,
+                    "sixes": 3,
+                    "strkrate": "71.43",
+                    "name": "Rishabh Pant",
+                    "nickname": "Rishabh Pant",
+                    "iscaptain": false,
+                    "iskeeper": true,
+                    "outdec": "batting",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 14691,
+                    "balls": 0,
+                    "runs": 0,
+                    "fours": 0,
+                    "sixes": 0,
+                    "strkrate": "0",
+                    "name": "Dhruv Jurel",
+                    "nickname": "Dhruv Jurel",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 10945,
+                    "balls": 0,
+                    "runs": 0,
+                    "fours": 0,
+                    "sixes": 0,
+                    "strkrate": "0",
+                    "name": "Washington Sundar",
+                    "nickname": "Washington Sundar",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 14596,
+                    "balls": 0,
+                    "runs": 0,
+                    "fours": 0,
+                    "sixes": 0,
+                    "strkrate": "0",
+                    "name": "Manav Suthar",
+                    "nickname": "Manav Suthar",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 8292,
+                    "balls": 0,
+                    "runs": 0,
+                    "fours": 0,
+                    "sixes": 0,
+                    "strkrate": "0",
+                    "name": "Kuldeep Yadav",
+                    "nickname": "Kuldeep Yadav",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 10808,
+                    "balls": 0,
+                    "runs": 0,
+                    "fours": 0,
+                    "sixes": 0,
+                    "strkrate": "0",
+                    "name": "Mohammed Siraj",
+                    "nickname": "Mohammed Siraj",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 10551,
+                    "balls": 0,
+                    "runs": 0,
+                    "fours": 0,
+                    "sixes": 0,
+                    "strkrate": "0",
+                    "name": "Prasidh Krishna",
+                    "nickname": "Prasidh Krishna",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "outdec": "",
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "iscbplusfree": false,
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                }
+            ],
+            "bowler": [
+                {
+                    "id": 14299,
+                    "overs": "15",
+                    "maidens": 2,
+                    "wickets": 1,
+                    "runs": 61,
+                    "economy": "4.1",
+                    "name": "Ziaur Rahman Sharifi",
+                    "nickname": "Ziaur Rahman Sharifi",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "dots": 2,
+                    "balls": 150,
+                    "rpb": 0.41,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 13214,
+                    "overs": "14",
+                    "maidens": 3,
+                    "wickets": 0,
+                    "runs": 42,
+                    "economy": "3",
+                    "name": "Azmatullah Omarzai",
+                    "nickname": "Azmatullah Omarzai",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "dots": 3,
+                    "balls": 140,
+                    "rpb": 0.3,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 19267,
+                    "overs": "13",
+                    "maidens": 1,
+                    "wickets": 2,
+                    "runs": 67,
+                    "economy": "5.2",
+                    "name": "Mohammad Saleem Safi",
+                    "nickname": "Saleem Safi",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "dots": 1,
+                    "balls": 130,
+                    "rpb": 0.52,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 22956,
+                    "overs": "20",
+                    "maidens": 0,
+                    "wickets": 0,
+                    "runs": 95,
+                    "economy": "4.8",
+                    "name": "Nangeyalia Kharote",
+                    "nickname": "Nangeyalia Kharote",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "dots": 0,
+                    "balls": 200,
+                    "rpb": 0.47,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 15752,
+                    "overs": "6",
+                    "maidens": 0,
+                    "wickets": 0,
+                    "runs": 37,
+                    "economy": "6.2",
+                    "name": "Abdul Malik",
+                    "nickname": "Abdul Malik",
+                    "iscaptain": false,
+                    "iskeeper": false,
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "dots": 0,
+                    "balls": 60,
+                    "rpb": 0.62,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                },
+                {
+                    "id": 8277,
+                    "overs": "17",
+                    "maidens": 0,
+                    "wickets": 0,
+                    "runs": 61,
+                    "economy": "3.6",
+                    "name": "Hashmatullah Shahidi",
+                    "nickname": "Shahidi",
+                    "iscaptain": true,
+                    "iskeeper": false,
+                    "videotype": "",
+                    "videourl": "",
+                    "videoid": 0,
+                    "dots": 0,
+                    "balls": 170,
+                    "rpb": 0.36,
+                    "planid": 0,
+                    "imageid": 0,
+                    "premiumvideourl": "",
+                    "ispremiumfree": false,
+                    "inmatchchange": "",
+                    "isoverseas": false,
+                    "playingxichange": ""
+                }
+            ],
+            "fow": {
+                "fow": [
+                    {
+                        "batsmanid": 13940,
+                        "batsmanname": "Yashasvi Jaiswal",
+                        "overnbr": 11.6,
+                        "runs": 41,
+                        "ballnbr": 72
+                    },
+                    {
+                        "batsmanid": 13866,
+                        "batsmanname": "Sai Sudharsan",
+                        "overnbr": 42.4,
+                        "runs": 180,
+                        "ballnbr": 256
+                    },
+                    {
+                        "batsmanid": 8733,
+                        "batsmanname": "KL Rahul",
+                        "overnbr": 60.2,
+                        "runs": 247,
+                        "ballnbr": 362
+                    }
+                ]
+            },
+            "extras": {
+                "legbyes": 5,
+                "byes": 0,
+                "wides": 1,
+                "noballs": 4,
+                "penalty": 0,
+                "total": 10
+            },
+            "score": 368,
+            "wickets": 3,
+            "overs": 85.0,
+            "runrate": 4.33,
+            "batteamname": "India",
+            "batteamsname": "IND",
+            "isdeclared": false,
+            "isfollowon": false,
+            "ballnbr": 510,
+            "rpb": 0.72,
+            "partnership": {
+                "partnership": [
+                    {
+                        "id": 0,
+                        "bat1id": 13940,
+                        "bat1name": "Yashasvi Jaiswal",
+                        "bat1runs": 24,
+                        "bat1fours": 5,
+                        "bat1sixes": 0,
+                        "bat2id": 8733,
+                        "bat2name": "Rahul",
+                        "bat2runs": 16,
+                        "bat2fours": 3,
+                        "bat2sixes": 0,
+                        "totalruns": 41,
+                        "totalballs": 72,
+                        "bat1balls": 32,
+                        "bat2balls": 40,
+                        "teamname": "",
+                        "teamid": 0,
+                        "bat1ones": 2,
+                        "bat1twos": 1,
+                        "bat1threes": 0,
+                        "bat1fives": 0,
+                        "bat1boundaries": 5,
+                        "bat1sixers": 0,
+                        "bat2ones": 2,
+                        "bat2twos": 1,
+                        "bat2threes": 0,
+                        "bat2fives": 0,
+                        "bat2boundaries": 3,
+                        "bat2sixers": 0
+                    },
+                    {
+                        "id": 0,
+                        "bat1id": 13866,
+                        "bat1name": "Sai Sudharsan",
+                        "bat1runs": 81,
+                        "bat1fours": 13,
+                        "bat1sixes": 0,
+                        "bat2id": 8733,
+                        "bat2name": "Rahul",
+                        "bat2runs": 56,
+                        "bat2fours": 5,
+                        "bat2sixes": 0,
+                        "totalruns": 139,
+                        "totalballs": 184,
+                        "bat1balls": 104,
+                        "bat2balls": 81,
+                        "teamname": "",
+                        "teamid": 0,
+                        "bat1ones": 23,
+                        "bat1twos": 3,
+                        "bat1threes": 0,
+                        "bat1fives": 0,
+                        "bat1boundaries": 13,
+                        "bat1sixers": 0,
+                        "bat2ones": 23,
+                        "bat2twos": 5,
+                        "bat2threes": 1,
+                        "bat2fives": 0,
+                        "bat2boundaries": 5,
+                        "bat2sixers": 0
+                    },
+                    {
+                        "id": 0,
+                        "bat1id": 11808,
+                        "bat1name": "Shubman Gill",
+                        "bat1runs": 39,
+                        "bat1fours": 5,
+                        "bat1sixes": 1,
+                        "bat2id": 8733,
+                        "bat2name": "Rahul",
+                        "bat2runs": 28,
+                        "bat2fours": 3,
+                        "bat2sixes": 0,
+                        "totalruns": 67,
+                        "totalballs": 106,
+                        "bat1balls": 62,
+                        "bat2balls": 44,
+                        "teamname": "",
+                        "teamid": 0,
+                        "bat1ones": 10,
+                        "bat1twos": 0,
+                        "bat1threes": 1,
+                        "bat1fives": 0,
+                        "bat1boundaries": 5,
+                        "bat1sixers": 1,
+                        "bat2ones": 12,
+                        "bat2twos": 2,
+                        "bat2threes": 0,
+                        "bat2fives": 0,
+                        "bat2boundaries": 3,
+                        "bat2sixers": 0
+                    },
+                    {
+                        "id": 0,
+                        "bat1id": 11808,
+                        "bat1name": "Shubman Gill",
+                        "bat1runs": 64,
+                        "bat1fours": 6,
+                        "bat1sixes": 0,
+                        "bat2id": 10744,
+                        "bat2name": "Rishabh Pant",
+                        "bat2runs": 50,
+                        "bat2fours": 2,
+                        "bat2sixes": 3,
+                        "totalruns": 121,
+                        "totalballs": 148,
+                        "bat1balls": 81,
+                        "bat2balls": 70,
+                        "teamname": "",
+                        "teamid": 0,
+                        "bat1ones": 30,
+                        "bat1twos": 5,
+                        "bat1threes": 0,
+                        "bat1fives": 0,
+                        "bat1boundaries": 6,
+                        "bat1sixers": 0,
+                        "bat2ones": 20,
+                        "bat2twos": 2,
+                        "bat2threes": 0,
+                        "bat2fives": 0,
+                        "bat2boundaries": 2,
+                        "bat2sixers": 3
+                    }
+                ]
+            }
+        }
+    ],
+    "ismatchcomplete": false,
+    "appindex": {
+        "seotitle": "Cricket scorecard - IND vs AFG One-off Test,Afghanistan tour of India 2026 | Cricbuzz.com",
+        "weburl": "http://www.cricbuzz.com/live-cricket-scorecard/148382/ind-vs-afg-one-off-test-afghanistan-tour-of-india-2026"
+    },
+    "status": "Day 1: Stumps - India opt to bat",
+    "responselastupdated": 1780759816
+}
+
+Tema playing 11 and other palyer by using team id and macth id from match details response:-
+postman request 'https://cricbuzz-cricket.p.rapidapi.com/mcenter/v1/148382/team/2' \
+  --header 'Content-Type: application/json' \
+  --header 'x-rapidapi-host: cricbuzz-cricket.p.rapidapi.com' \
+  --header 'x-rapidapi-key: a13885e6f8mshb6863976f9c74dcp15ff38jsnd774e276b914'
+
+Response:-
+{
+    "player": [
+        {
+            "player": [
+                {
+                    "id": "8733",
+                    "name": "KL Rahul",
+                    "captain": false,
+                    "role": "WK-Batsman",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 616523,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "13940",
+                    "name": "Yashasvi Jaiswal",
+                    "captain": false,
+                    "role": "Batsman",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 591942,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "13866",
+                    "name": "Sai Sudharsan",
+                    "captain": false,
+                    "role": "Batsman",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 717782,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "11808",
+                    "name": "Shubman Gill",
+                    "captain": true,
+                    "role": "Batsman",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 616515,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "10744",
+                    "name": "Rishabh Pant",
+                    "captain": false,
+                    "role": "WK-Batsman",
+                    "keeper": true,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 616524,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "14691",
+                    "name": "Dhruv Jurel",
+                    "captain": false,
+                    "role": "WK-Batsman",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 591954,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "10945",
+                    "name": "Washington Sundar",
+                    "captain": false,
+                    "role": "Bowling Allrounder",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 616522,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "14596",
+                    "name": "Manav Suthar",
+                    "captain": false,
+                    "role": "Bowling Allrounder",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 182026,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "8292",
+                    "name": "Kuldeep Yadav",
+                    "captain": false,
+                    "role": "Bowler",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 846039,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "10808",
+                    "name": "Mohammed Siraj",
+                    "captain": false,
+                    "role": "Bowler",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 591952,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "10551",
+                    "name": "Prasidh Krishna",
+                    "captain": false,
+                    "role": "Bowler",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 591958,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                }
+            ],
+            "category": "playing XI"
+        },
+        {
+            "player": [
+                {
+                    "id": "14701",
+                    "name": "Nitish Kumar Reddy",
+                    "captain": false,
+                    "role": "Batting Allrounder",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 591947,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "22141",
+                    "name": "Gurnoor Brar",
+                    "captain": false,
+                    "role": "Bowler",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 182026,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "14695",
+                    "name": "Harsh Dubey",
+                    "captain": false,
+                    "role": "Bowling Allrounder",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 182026,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "13088",
+                    "name": "Devdutt Padikkal",
+                    "captain": false,
+                    "role": "Batsman",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 591960,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                }
+            ],
+            "category": "bench"
+        },
+        {
+            "player": [
+                {
+                    "id": "308",
+                    "name": "Gautam Gambhir",
+                    "captain": false,
+                    "role": "Head Coach",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 154519,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "640",
+                    "name": "Ryan ten Doeschate",
+                    "captain": false,
+                    "role": "Assistant coach",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 155932,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "45950",
+                    "name": "T Dilip",
+                    "captain": false,
+                    "role": "Fielding Coach",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 182026,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "608",
+                    "name": "Morne Morkel",
+                    "captain": false,
+                    "role": "Bowling Coach",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 157278,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "8851",
+                    "name": "Sitanshu Kotak",
+                    "captain": false,
+                    "role": "Batting Coach",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 182026,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                },
+                {
+                    "id": "3921",
+                    "name": "Sairaj Bahutule",
+                    "captain": false,
+                    "role": "Spin Bowling Coach",
+                    "keeper": false,
+                    "teamname": "IND",
+                    "isheader": false,
+                    "imageId": 0,
+                    "battingStyle": "",
+                    "bowlingStyle": "",
+                    "faceimageid": 182026,
+                    "countryimageid": 0,
+                    "playingxichange": "",
+                    "inmatchchange": "",
+                    "isoverseas": false
+                }
+            ],
+            "category": "support staff"
+        }
+    ]
+}
